@@ -7,19 +7,19 @@
 
 ## Observation
 
-Conventional social platforms are very good at sustaining attention, but much less reliable at helping verified people form safe, continuous relationships in the real world.
+Social Beings began with a question: what would a social product look like if it started with trusted, real-world events and helped relationships continue after people met?
 
 ## Hypothesis
 
-A social product could begin with trusted identity, small events and circles, then use AI to support continuity and safety without making the assistant the centre of the relationship.
+Small events, clear trust signals and continuity after meeting could make it easier for people to move from discovery to an ongoing real-world relationship.
 
 ## Product system
 
-The exploration connects verified profiles, event discovery and creation, matching, circles, group continuity, chat, moderation, memory and safety-aware typed AI actions.
+The exploration connects profiles with trust signals, event discovery and creation, matching, circles, group continuity, chat, moderation, memory and safety-aware typed AI actions.
 
 ```mermaid
 flowchart LR
-  VerifiedPerson --> Event
+  PersonWithTrustSignals --> Event
   Event --> Circle
   Circle --> Continuity
   Continuity --> Trust
@@ -40,4 +40,4 @@ I framed the thesis, mapped the trust and event loops, designed the end-to-end e
 
 ## What it is—and is not
 
-This is a serious product hypothesis, not a claim to have solved loneliness or reinvented society. The work asks whether explicit product rules can support trust and real-world continuity without quietly rewarding the opposite behaviour.
+This is a serious product hypothesis, not a claim to have solved loneliness or reinvented society. The prototype makes its core questions testable: how trust should be signalled, how continuity follows an event and where AI actions need clear boundaries.
